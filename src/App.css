@@ -1,0 +1,78 @@
+:root {
+  --color-principal: #6d4c41;
+  --color-principal-oscuro: #4e342e;
+  --color-acento: #d7ccc8;
+}
+
+.navbar-tienda-madera {
+  background-image: url('/navbar.jpg') !important;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+
+body {
+  background-image: url('/background.jpg'); 
+  background-repeat: repeat;
+  background-attachment: fixed;
+  background-position: center;
+  background-color: #ffffff; 
+}
+
+.btn-tienda {
+  background-color: var(--color-principal);
+  border-color: var(--color-principal);
+  color: white;
+}
+
+.btn-tienda:hover {
+  background-color: var(--color-principal-oscuro);
+  border-color: var(--color-principal-oscuro);
+  color: white;
+}
+
+.text-tienda {
+  color: var(--color-principal-oscuro);
+}
+
+.card-instrumento {
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  border-top: 4px solid var(--color-acento);
+}
+
+.card-instrumento:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.1) !important;
+}
+
+.form-instrumento {
+  border-top: 4px solid var(--color-principal);
+}
+
+.card-tipo-cambio {
+  border-left: 4px solid var(--color-principal);
+  background-color: #fffaf5;
+}
+
+.alert-flotante {
+  position: sticky;
+  top: 0.5rem;
+  z-index: 50;
+}
+
+.modal-backdrop-custom {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-card-custom {
+  width: 90%;
+  max-width: 420px;
+}
